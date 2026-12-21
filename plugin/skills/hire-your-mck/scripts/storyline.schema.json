@@ -133,7 +133,8 @@
             "mono",
             "vivid",
             "slate",
-            "terracotta"
+            "terracotta",
+            "voyoka"
           ],
           "default": "navy",
           "description": "Color theme from templates/themes.json. Grammar is the same for every theme (D8)."
@@ -144,7 +145,8 @@
             "aptos-serif-aptos",
             "arial",
             "calibri",
-            "aptos"
+            "aptos",
+            "manrope"
           ],
           "description": "Overrides the theme's font pair. Omit to use the theme default (D10)."
         },
