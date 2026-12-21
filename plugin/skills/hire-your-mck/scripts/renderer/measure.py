@@ -33,6 +33,8 @@ _FILES = {
                 ["Calibri Bold.ttf", "calibrib.ttf", "Calibrib.ttf", "Carlito-Bold.ttf", "LiberationSans-Bold.ttf"]),
     "aptos": (["Aptos.ttf", "aptos.ttf", "LiberationSans-Regular.ttf"],
               ["Aptos-Bold.ttf", "Aptos Bold.ttf", "aptos-bold.ttf", "LiberationSans-Bold.ttf"]),
+    "manrope": (["Manrope-Regular.ttf", "LiberationSans-Regular.ttf"],
+                ["Manrope-Bold.ttf", "LiberationSans-Bold.ttf"]),
     "aptos serif": (["Aptos Serif.ttf", "AptosSerif.ttf", "Georgia.ttf", "Gelasio-Regular.ttf"],
                     ["Aptos Serif Bold.ttf", "AptosSerif-Bold.ttf", "Georgia Bold.ttf", "Gelasio-Bold.ttf"]),
 }

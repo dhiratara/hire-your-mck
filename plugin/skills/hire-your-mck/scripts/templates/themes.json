@@ -90,6 +90,17 @@
       "sidebar": "#F6F1EC",
       "sidebar_text": "#2B211C",
       "big_number": "#C4532D"
+    },
+    "voyoka": {
+      "label": "Voyoka",
+      "font_pair": "manrope",
+      "title": "#303440",
+      "primary": "#0E65F0",
+      "highlight": "#F37161",
+      "other_bars": "#C5D3E3",
+      "sidebar": "#EEF4FE",
+      "sidebar_text": "#303440",
+      "big_number": "#0E65F0"
     }
   },
   "font_pairs": {
@@ -134,6 +145,16 @@
         "body": "Arial"
       },
       "note": "Microsoft 365 only"
+    },
+    "manrope": {
+      "label": "Manrope (Voyoka brand)",
+      "title": "Manrope",
+      "body": "Manrope",
+      "fallback": {
+        "title": "Arial",
+        "body": "Arial"
+      },
+      "note": "Voyoka template font; free from Google Fonts. PowerPoint falls back to Arial if not installed"
     }
   }
 }
